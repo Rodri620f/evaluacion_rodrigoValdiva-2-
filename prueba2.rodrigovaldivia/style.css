@@ -1,0 +1,23 @@
+.header{
+    background-color: rgba(6, 6, 6, 0.905);
+    position: sticky;
+    display: flex;
+    top: 0;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+
+}
+.logo{
+    width: 20%;
+    height: 10%;
+}
+div.logo img{
+    margin-left: 20px;
+    margin-top: 5px;
+    
+}
+.menu{
+    text-align: right;
+    color: white;
+}
